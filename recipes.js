@@ -2966,5 +2966,3576 @@ const raw = [
       ]
     ],
     "Cook pasta. Simmer chickpeas in sauce, wilt spinach and toss with pasta."
+  ],
+  [
+    "Chicken breast lemon herb plate",
+    "Dinner",
+    25,
+    3.99,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "asparagus",
+        100
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ],
+      [
+        "oregano",
+        2
+      ]
+    ],
+    "Warm cooked quinoa. Season the protein with lemon and oregano and cook until safely done; saut\u00e9 asparagus in oil and serve together."
+  ],
+  [
+    "Chicken thigh lemon herb plate",
+    "Dinner",
+    25,
+    3.99,
+    [
+      [
+        "chicken thigh",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "asparagus",
+        100
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ],
+      [
+        "oregano",
+        2
+      ]
+    ],
+    "Warm cooked quinoa. Season the protein with lemon and oregano and cook until safely done; saut\u00e9 asparagus in oil and serve together."
+  ],
+  [
+    "Pork loin lemon herb plate",
+    "Dinner",
+    25,
+    3.99,
+    [
+      [
+        "pork loin",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "asparagus",
+        100
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ],
+      [
+        "oregano",
+        2
+      ]
+    ],
+    "Warm cooked quinoa. Season the protein with lemon and oregano and cook until safely done; saut\u00e9 asparagus in oil and serve together."
+  ],
+  [
+    "Cod lemon herb plate",
+    "Dinner",
+    25,
+    5.81,
+    [
+      [
+        "cod",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "asparagus",
+        100
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ],
+      [
+        "oregano",
+        2
+      ]
+    ],
+    "Warm cooked quinoa. Season the protein with lemon and oregano and cook until safely done; saut\u00e9 asparagus in oil and serve together."
+  ],
+  [
+    "Salmon lemon herb plate",
+    "Dinner",
+    25,
+    5.81,
+    [
+      [
+        "salmon",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "asparagus",
+        100
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ],
+      [
+        "oregano",
+        2
+      ]
+    ],
+    "Warm cooked quinoa. Season the protein with lemon and oregano and cook until safely done; saut\u00e9 asparagus in oil and serve together."
+  ],
+  [
+    "Shrimp lemon herb plate",
+    "Dinner",
+    25,
+    5.81,
+    [
+      [
+        "shrimp",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "asparagus",
+        100
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ],
+      [
+        "oregano",
+        2
+      ]
+    ],
+    "Warm cooked quinoa. Season the protein with lemon and oregano and cook until safely done; saut\u00e9 asparagus in oil and serve together."
+  ],
+  [
+    "Tofu lemon herb plate",
+    "Dinner",
+    25,
+    3.02,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "asparagus",
+        100
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ],
+      [
+        "oregano",
+        2
+      ]
+    ],
+    "Warm cooked quinoa. Season the protein with lemon and oregano and cook until safely done; saut\u00e9 asparagus in oil and serve together."
+  ],
+  [
+    "Chicken breast greek pita",
+    "Lunch Dinner",
+    20,
+    3.99,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "pita",
+        75
+      ],
+      [
+        "cucumber",
+        60
+      ],
+      [
+        "tomato",
+        60
+      ],
+      [
+        "feta",
+        30
+      ],
+      [
+        "plain yogurt",
+        40
+      ],
+      [
+        "lemon juice",
+        10
+      ]
+    ],
+    "Warm pita. Cook protein if needed; slice and fill with cucumber, tomato, feta and yogurt mixed with lemon."
+  ],
+  [
+    "Chicken thigh greek pita",
+    "Lunch Dinner",
+    20,
+    3.99,
+    [
+      [
+        "chicken thigh",
+        130
+      ],
+      [
+        "pita",
+        75
+      ],
+      [
+        "cucumber",
+        60
+      ],
+      [
+        "tomato",
+        60
+      ],
+      [
+        "feta",
+        30
+      ],
+      [
+        "plain yogurt",
+        40
+      ],
+      [
+        "lemon juice",
+        10
+      ]
+    ],
+    "Warm pita. Cook protein if needed; slice and fill with cucumber, tomato, feta and yogurt mixed with lemon."
+  ],
+  [
+    "Steak greek pita",
+    "Lunch Dinner",
+    20,
+    5.81,
+    [
+      [
+        "steak",
+        130
+      ],
+      [
+        "pita",
+        75
+      ],
+      [
+        "cucumber",
+        60
+      ],
+      [
+        "tomato",
+        60
+      ],
+      [
+        "feta",
+        30
+      ],
+      [
+        "plain yogurt",
+        40
+      ],
+      [
+        "lemon juice",
+        10
+      ]
+    ],
+    "Warm pita. Cook protein if needed; slice and fill with cucumber, tomato, feta and yogurt mixed with lemon."
+  ],
+  [
+    "Chickpeas greek pita",
+    "Lunch Dinner",
+    20,
+    3.02,
+    [
+      [
+        "chickpeas",
+        130
+      ],
+      [
+        "pita",
+        75
+      ],
+      [
+        "cucumber",
+        60
+      ],
+      [
+        "tomato",
+        60
+      ],
+      [
+        "feta",
+        30
+      ],
+      [
+        "plain yogurt",
+        40
+      ],
+      [
+        "lemon juice",
+        10
+      ]
+    ],
+    "Warm pita. Cook protein if needed; slice and fill with cucumber, tomato, feta and yogurt mixed with lemon."
+  ],
+  [
+    "White beans greek pita",
+    "Lunch Dinner",
+    20,
+    3.02,
+    [
+      [
+        "white beans",
+        130
+      ],
+      [
+        "pita",
+        75
+      ],
+      [
+        "cucumber",
+        60
+      ],
+      [
+        "tomato",
+        60
+      ],
+      [
+        "feta",
+        30
+      ],
+      [
+        "plain yogurt",
+        40
+      ],
+      [
+        "lemon juice",
+        10
+      ]
+    ],
+    "Warm pita. Cook protein if needed; slice and fill with cucumber, tomato, feta and yogurt mixed with lemon."
+  ],
+  [
+    "Tofu greek pita",
+    "Lunch Dinner",
+    20,
+    3.02,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "pita",
+        75
+      ],
+      [
+        "cucumber",
+        60
+      ],
+      [
+        "tomato",
+        60
+      ],
+      [
+        "feta",
+        30
+      ],
+      [
+        "plain yogurt",
+        40
+      ],
+      [
+        "lemon juice",
+        10
+      ]
+    ],
+    "Warm pita. Cook protein if needed; slice and fill with cucumber, tomato, feta and yogurt mixed with lemon."
+  ],
+  [
+    "Chicken breast coconut curry",
+    "Lunch Dinner",
+    30,
+    4.27,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "rice",
+        150
+      ],
+      [
+        "coconut milk",
+        80
+      ],
+      [
+        "bell pepper",
+        80
+      ],
+      [
+        "onion",
+        40
+      ],
+      [
+        "curry powder",
+        5
+      ]
+    ],
+    "Saut\u00e9 onion and pepper, stir in curry powder and coconut milk, then simmer protein until safely cooked. Serve over cooked rice."
+  ],
+  [
+    "Chicken thigh coconut curry",
+    "Lunch Dinner",
+    30,
+    4.27,
+    [
+      [
+        "chicken thigh",
+        130
+      ],
+      [
+        "rice",
+        150
+      ],
+      [
+        "coconut milk",
+        80
+      ],
+      [
+        "bell pepper",
+        80
+      ],
+      [
+        "onion",
+        40
+      ],
+      [
+        "curry powder",
+        5
+      ]
+    ],
+    "Saut\u00e9 onion and pepper, stir in curry powder and coconut milk, then simmer protein until safely cooked. Serve over cooked rice."
+  ],
+  [
+    "Shrimp coconut curry",
+    "Lunch Dinner",
+    30,
+    6.09,
+    [
+      [
+        "shrimp",
+        130
+      ],
+      [
+        "rice",
+        150
+      ],
+      [
+        "coconut milk",
+        80
+      ],
+      [
+        "bell pepper",
+        80
+      ],
+      [
+        "onion",
+        40
+      ],
+      [
+        "curry powder",
+        5
+      ]
+    ],
+    "Saut\u00e9 onion and pepper, stir in curry powder and coconut milk, then simmer protein until safely cooked. Serve over cooked rice."
+  ],
+  [
+    "Cod coconut curry",
+    "Lunch Dinner",
+    30,
+    6.09,
+    [
+      [
+        "cod",
+        130
+      ],
+      [
+        "rice",
+        150
+      ],
+      [
+        "coconut milk",
+        80
+      ],
+      [
+        "bell pepper",
+        80
+      ],
+      [
+        "onion",
+        40
+      ],
+      [
+        "curry powder",
+        5
+      ]
+    ],
+    "Saut\u00e9 onion and pepper, stir in curry powder and coconut milk, then simmer protein until safely cooked. Serve over cooked rice."
+  ],
+  [
+    "Tofu coconut curry",
+    "Lunch Dinner",
+    30,
+    3.3,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "rice",
+        150
+      ],
+      [
+        "coconut milk",
+        80
+      ],
+      [
+        "bell pepper",
+        80
+      ],
+      [
+        "onion",
+        40
+      ],
+      [
+        "curry powder",
+        5
+      ]
+    ],
+    "Saut\u00e9 onion and pepper, stir in curry powder and coconut milk, then simmer protein until safely cooked. Serve over cooked rice."
+  ],
+  [
+    "Chickpeas coconut curry",
+    "Lunch Dinner",
+    30,
+    3.3,
+    [
+      [
+        "chickpeas",
+        130
+      ],
+      [
+        "rice",
+        150
+      ],
+      [
+        "coconut milk",
+        80
+      ],
+      [
+        "bell pepper",
+        80
+      ],
+      [
+        "onion",
+        40
+      ],
+      [
+        "curry powder",
+        5
+      ]
+    ],
+    "Saut\u00e9 onion and pepper, stir in curry powder and coconut milk, then simmer protein until safely cooked. Serve over cooked rice."
+  ],
+  [
+    "Lentils coconut curry",
+    "Lunch Dinner",
+    30,
+    3.3,
+    [
+      [
+        "lentils",
+        130
+      ],
+      [
+        "rice",
+        150
+      ],
+      [
+        "coconut milk",
+        80
+      ],
+      [
+        "bell pepper",
+        80
+      ],
+      [
+        "onion",
+        40
+      ],
+      [
+        "curry powder",
+        5
+      ]
+    ],
+    "Saut\u00e9 onion and pepper, stir in curry powder and coconut milk, then simmer protein until safely cooked. Serve over cooked rice."
+  ],
+  [
+    "Chicken breast ginger stir-fry",
+    "Lunch Dinner",
+    20,
+    4.16,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "rice noodles",
+        160
+      ],
+      [
+        "cabbage",
+        80
+      ],
+      [
+        "carrot",
+        60
+      ],
+      [
+        "soy sauce",
+        12
+      ],
+      [
+        "ginger",
+        5
+      ],
+      [
+        "sesame oil",
+        6
+      ]
+    ],
+    "Prepare noodles. Stir-fry sliced protein until safely cooked, add vegetables, ginger and soy sauce, then toss with noodles."
+  ],
+  [
+    "Pork loin ginger stir-fry",
+    "Lunch Dinner",
+    20,
+    4.16,
+    [
+      [
+        "pork loin",
+        130
+      ],
+      [
+        "rice noodles",
+        160
+      ],
+      [
+        "cabbage",
+        80
+      ],
+      [
+        "carrot",
+        60
+      ],
+      [
+        "soy sauce",
+        12
+      ],
+      [
+        "ginger",
+        5
+      ],
+      [
+        "sesame oil",
+        6
+      ]
+    ],
+    "Prepare noodles. Stir-fry sliced protein until safely cooked, add vegetables, ginger and soy sauce, then toss with noodles."
+  ],
+  [
+    "Steak ginger stir-fry",
+    "Lunch Dinner",
+    20,
+    5.98,
+    [
+      [
+        "steak",
+        130
+      ],
+      [
+        "rice noodles",
+        160
+      ],
+      [
+        "cabbage",
+        80
+      ],
+      [
+        "carrot",
+        60
+      ],
+      [
+        "soy sauce",
+        12
+      ],
+      [
+        "ginger",
+        5
+      ],
+      [
+        "sesame oil",
+        6
+      ]
+    ],
+    "Prepare noodles. Stir-fry sliced protein until safely cooked, add vegetables, ginger and soy sauce, then toss with noodles."
+  ],
+  [
+    "Shrimp ginger stir-fry",
+    "Lunch Dinner",
+    20,
+    5.98,
+    [
+      [
+        "shrimp",
+        130
+      ],
+      [
+        "rice noodles",
+        160
+      ],
+      [
+        "cabbage",
+        80
+      ],
+      [
+        "carrot",
+        60
+      ],
+      [
+        "soy sauce",
+        12
+      ],
+      [
+        "ginger",
+        5
+      ],
+      [
+        "sesame oil",
+        6
+      ]
+    ],
+    "Prepare noodles. Stir-fry sliced protein until safely cooked, add vegetables, ginger and soy sauce, then toss with noodles."
+  ],
+  [
+    "Tofu ginger stir-fry",
+    "Lunch Dinner",
+    20,
+    3.19,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "rice noodles",
+        160
+      ],
+      [
+        "cabbage",
+        80
+      ],
+      [
+        "carrot",
+        60
+      ],
+      [
+        "soy sauce",
+        12
+      ],
+      [
+        "ginger",
+        5
+      ],
+      [
+        "sesame oil",
+        6
+      ]
+    ],
+    "Prepare noodles. Stir-fry sliced protein until safely cooked, add vegetables, ginger and soy sauce, then toss with noodles."
+  ],
+  [
+    "Edamame ginger stir-fry",
+    "Lunch Dinner",
+    20,
+    3.19,
+    [
+      [
+        "edamame",
+        130
+      ],
+      [
+        "rice noodles",
+        160
+      ],
+      [
+        "cabbage",
+        80
+      ],
+      [
+        "carrot",
+        60
+      ],
+      [
+        "soy sauce",
+        12
+      ],
+      [
+        "ginger",
+        5
+      ],
+      [
+        "sesame oil",
+        6
+      ]
+    ],
+    "Prepare noodles. Stir-fry sliced protein until safely cooked, add vegetables, ginger and soy sauce, then toss with noodles."
+  ],
+  [
+    "Chicken thigh roasted vegetable tray",
+    "Dinner",
+    40,
+    4.06,
+    [
+      [
+        "chicken thigh",
+        130
+      ],
+      [
+        "sweet potato",
+        180
+      ],
+      [
+        "cauliflower",
+        100
+      ],
+      [
+        "olive oil",
+        10
+      ],
+      [
+        "paprika",
+        3
+      ]
+    ],
+    "Roast diced vegetables with oil and paprika at 425\u00b0F until tender. Cook protein separately or add to tray with enough time to reach safe doneness."
+  ],
+  [
+    "Chicken breast roasted vegetable tray",
+    "Dinner",
+    40,
+    4.06,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "sweet potato",
+        180
+      ],
+      [
+        "cauliflower",
+        100
+      ],
+      [
+        "olive oil",
+        10
+      ],
+      [
+        "paprika",
+        3
+      ]
+    ],
+    "Roast diced vegetables with oil and paprika at 425\u00b0F until tender. Cook protein separately or add to tray with enough time to reach safe doneness."
+  ],
+  [
+    "Pork loin roasted vegetable tray",
+    "Dinner",
+    40,
+    4.06,
+    [
+      [
+        "pork loin",
+        130
+      ],
+      [
+        "sweet potato",
+        180
+      ],
+      [
+        "cauliflower",
+        100
+      ],
+      [
+        "olive oil",
+        10
+      ],
+      [
+        "paprika",
+        3
+      ]
+    ],
+    "Roast diced vegetables with oil and paprika at 425\u00b0F until tender. Cook protein separately or add to tray with enough time to reach safe doneness."
+  ],
+  [
+    "Salmon roasted vegetable tray",
+    "Dinner",
+    40,
+    5.88,
+    [
+      [
+        "salmon",
+        130
+      ],
+      [
+        "sweet potato",
+        180
+      ],
+      [
+        "cauliflower",
+        100
+      ],
+      [
+        "olive oil",
+        10
+      ],
+      [
+        "paprika",
+        3
+      ]
+    ],
+    "Roast diced vegetables with oil and paprika at 425\u00b0F until tender. Cook protein separately or add to tray with enough time to reach safe doneness."
+  ],
+  [
+    "Cod roasted vegetable tray",
+    "Dinner",
+    40,
+    5.88,
+    [
+      [
+        "cod",
+        130
+      ],
+      [
+        "sweet potato",
+        180
+      ],
+      [
+        "cauliflower",
+        100
+      ],
+      [
+        "olive oil",
+        10
+      ],
+      [
+        "paprika",
+        3
+      ]
+    ],
+    "Roast diced vegetables with oil and paprika at 425\u00b0F until tender. Cook protein separately or add to tray with enough time to reach safe doneness."
+  ],
+  [
+    "Tofu roasted vegetable tray",
+    "Dinner",
+    40,
+    3.08,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "sweet potato",
+        180
+      ],
+      [
+        "cauliflower",
+        100
+      ],
+      [
+        "olive oil",
+        10
+      ],
+      [
+        "paprika",
+        3
+      ]
+    ],
+    "Roast diced vegetables with oil and paprika at 425\u00b0F until tender. Cook protein separately or add to tray with enough time to reach safe doneness."
+  ],
+  [
+    "Chickpeas roasted vegetable tray",
+    "Dinner",
+    40,
+    3.08,
+    [
+      [
+        "chickpeas",
+        130
+      ],
+      [
+        "sweet potato",
+        180
+      ],
+      [
+        "cauliflower",
+        100
+      ],
+      [
+        "olive oil",
+        10
+      ],
+      [
+        "paprika",
+        3
+      ]
+    ],
+    "Roast diced vegetables with oil and paprika at 425\u00b0F until tender. Cook protein separately or add to tray with enough time to reach safe doneness."
+  ],
+  [
+    "Chicken breast mediterranean grain salad",
+    "Lunch Dinner",
+    15,
+    4.28,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "couscous",
+        150
+      ],
+      [
+        "cucumber",
+        80
+      ],
+      [
+        "tomato",
+        80
+      ],
+      [
+        "feta",
+        25
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        7
+      ]
+    ],
+    "Prepare couscous, cool slightly and toss with ready-to-eat protein, chopped vegetables, feta, lemon and oil."
+  ],
+  [
+    "Tuna mediterranean grain salad",
+    "Lunch Dinner",
+    15,
+    3.3,
+    [
+      [
+        "tuna",
+        130
+      ],
+      [
+        "couscous",
+        150
+      ],
+      [
+        "cucumber",
+        80
+      ],
+      [
+        "tomato",
+        80
+      ],
+      [
+        "feta",
+        25
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        7
+      ]
+    ],
+    "Prepare couscous, cool slightly and toss with ready-to-eat protein, chopped vegetables, feta, lemon and oil."
+  ],
+  [
+    "Chickpeas mediterranean grain salad",
+    "Lunch Dinner",
+    15,
+    3.3,
+    [
+      [
+        "chickpeas",
+        130
+      ],
+      [
+        "couscous",
+        150
+      ],
+      [
+        "cucumber",
+        80
+      ],
+      [
+        "tomato",
+        80
+      ],
+      [
+        "feta",
+        25
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        7
+      ]
+    ],
+    "Prepare couscous, cool slightly and toss with ready-to-eat protein, chopped vegetables, feta, lemon and oil."
+  ],
+  [
+    "White beans mediterranean grain salad",
+    "Lunch Dinner",
+    15,
+    3.3,
+    [
+      [
+        "white beans",
+        130
+      ],
+      [
+        "couscous",
+        150
+      ],
+      [
+        "cucumber",
+        80
+      ],
+      [
+        "tomato",
+        80
+      ],
+      [
+        "feta",
+        25
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        7
+      ]
+    ],
+    "Prepare couscous, cool slightly and toss with ready-to-eat protein, chopped vegetables, feta, lemon and oil."
+  ],
+  [
+    "Lentils mediterranean grain salad",
+    "Lunch Dinner",
+    15,
+    3.3,
+    [
+      [
+        "lentils",
+        130
+      ],
+      [
+        "couscous",
+        150
+      ],
+      [
+        "cucumber",
+        80
+      ],
+      [
+        "tomato",
+        80
+      ],
+      [
+        "feta",
+        25
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        7
+      ]
+    ],
+    "Prepare couscous, cool slightly and toss with ready-to-eat protein, chopped vegetables, feta, lemon and oil."
+  ],
+  [
+    "Tofu mediterranean grain salad",
+    "Lunch Dinner",
+    15,
+    3.3,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "couscous",
+        150
+      ],
+      [
+        "cucumber",
+        80
+      ],
+      [
+        "tomato",
+        80
+      ],
+      [
+        "feta",
+        25
+      ],
+      [
+        "lemon juice",
+        15
+      ],
+      [
+        "olive oil",
+        7
+      ]
+    ],
+    "Prepare couscous, cool slightly and toss with ready-to-eat protein, chopped vegetables, feta, lemon and oil."
+  ],
+  [
+    "Ground beef burrito",
+    "Lunch Dinner",
+    20,
+    4.19,
+    [
+      [
+        "ground beef",
+        130
+      ],
+      [
+        "tortilla",
+        75
+      ],
+      [
+        "brown rice",
+        100
+      ],
+      [
+        "corn",
+        60
+      ],
+      [
+        "salsa",
+        45
+      ],
+      [
+        "avocado",
+        50
+      ]
+    ],
+    "Cook protein safely if needed. Warm tortilla and fill with cooked rice, protein, corn, salsa and avocado; roll tightly."
+  ],
+  [
+    "Ground turkey burrito",
+    "Lunch Dinner",
+    20,
+    4.19,
+    [
+      [
+        "ground turkey",
+        130
+      ],
+      [
+        "tortilla",
+        75
+      ],
+      [
+        "brown rice",
+        100
+      ],
+      [
+        "corn",
+        60
+      ],
+      [
+        "salsa",
+        45
+      ],
+      [
+        "avocado",
+        50
+      ]
+    ],
+    "Cook protein safely if needed. Warm tortilla and fill with cooked rice, protein, corn, salsa and avocado; roll tightly."
+  ],
+  [
+    "Chicken breast burrito",
+    "Lunch Dinner",
+    20,
+    4.19,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "tortilla",
+        75
+      ],
+      [
+        "brown rice",
+        100
+      ],
+      [
+        "corn",
+        60
+      ],
+      [
+        "salsa",
+        45
+      ],
+      [
+        "avocado",
+        50
+      ]
+    ],
+    "Cook protein safely if needed. Warm tortilla and fill with cooked rice, protein, corn, salsa and avocado; roll tightly."
+  ],
+  [
+    "Black beans burrito",
+    "Lunch Dinner",
+    20,
+    3.21,
+    [
+      [
+        "black beans",
+        130
+      ],
+      [
+        "tortilla",
+        75
+      ],
+      [
+        "brown rice",
+        100
+      ],
+      [
+        "corn",
+        60
+      ],
+      [
+        "salsa",
+        45
+      ],
+      [
+        "avocado",
+        50
+      ]
+    ],
+    "Cook protein safely if needed. Warm tortilla and fill with cooked rice, protein, corn, salsa and avocado; roll tightly."
+  ],
+  [
+    "Pork loin burrito",
+    "Lunch Dinner",
+    20,
+    4.19,
+    [
+      [
+        "pork loin",
+        130
+      ],
+      [
+        "tortilla",
+        75
+      ],
+      [
+        "brown rice",
+        100
+      ],
+      [
+        "corn",
+        60
+      ],
+      [
+        "salsa",
+        45
+      ],
+      [
+        "avocado",
+        50
+      ]
+    ],
+    "Cook protein safely if needed. Warm tortilla and fill with cooked rice, protein, corn, salsa and avocado; roll tightly."
+  ],
+  [
+    "Tofu burrito",
+    "Lunch Dinner",
+    20,
+    3.21,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "tortilla",
+        75
+      ],
+      [
+        "brown rice",
+        100
+      ],
+      [
+        "corn",
+        60
+      ],
+      [
+        "salsa",
+        45
+      ],
+      [
+        "avocado",
+        50
+      ]
+    ],
+    "Cook protein safely if needed. Warm tortilla and fill with cooked rice, protein, corn, salsa and avocado; roll tightly."
+  ],
+  [
+    "Ground beef tomato basil pasta",
+    "Lunch Dinner",
+    25,
+    4.17,
+    [
+      [
+        "ground beef",
+        130
+      ],
+      [
+        "pasta",
+        180
+      ],
+      [
+        "tomato sauce",
+        120
+      ],
+      [
+        "basil",
+        5
+      ],
+      [
+        "parmesan",
+        15
+      ],
+      [
+        "garlic",
+        5
+      ]
+    ],
+    "Cook pasta. Cook protein safely in a skillet with garlic, stir in sauce and simmer; toss with pasta and finish with basil and parmesan."
+  ],
+  [
+    "Ground turkey tomato basil pasta",
+    "Lunch Dinner",
+    25,
+    4.17,
+    [
+      [
+        "ground turkey",
+        130
+      ],
+      [
+        "pasta",
+        180
+      ],
+      [
+        "tomato sauce",
+        120
+      ],
+      [
+        "basil",
+        5
+      ],
+      [
+        "parmesan",
+        15
+      ],
+      [
+        "garlic",
+        5
+      ]
+    ],
+    "Cook pasta. Cook protein safely in a skillet with garlic, stir in sauce and simmer; toss with pasta and finish with basil and parmesan."
+  ],
+  [
+    "Chicken breast tomato basil pasta",
+    "Lunch Dinner",
+    25,
+    4.17,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "pasta",
+        180
+      ],
+      [
+        "tomato sauce",
+        120
+      ],
+      [
+        "basil",
+        5
+      ],
+      [
+        "parmesan",
+        15
+      ],
+      [
+        "garlic",
+        5
+      ]
+    ],
+    "Cook pasta. Cook protein safely in a skillet with garlic, stir in sauce and simmer; toss with pasta and finish with basil and parmesan."
+  ],
+  [
+    "Shrimp tomato basil pasta",
+    "Lunch Dinner",
+    25,
+    5.99,
+    [
+      [
+        "shrimp",
+        130
+      ],
+      [
+        "pasta",
+        180
+      ],
+      [
+        "tomato sauce",
+        120
+      ],
+      [
+        "basil",
+        5
+      ],
+      [
+        "parmesan",
+        15
+      ],
+      [
+        "garlic",
+        5
+      ]
+    ],
+    "Cook pasta. Cook protein safely in a skillet with garlic, stir in sauce and simmer; toss with pasta and finish with basil and parmesan."
+  ],
+  [
+    "White beans tomato basil pasta",
+    "Lunch Dinner",
+    25,
+    3.19,
+    [
+      [
+        "white beans",
+        130
+      ],
+      [
+        "pasta",
+        180
+      ],
+      [
+        "tomato sauce",
+        120
+      ],
+      [
+        "basil",
+        5
+      ],
+      [
+        "parmesan",
+        15
+      ],
+      [
+        "garlic",
+        5
+      ]
+    ],
+    "Cook pasta. Cook protein safely in a skillet with garlic, stir in sauce and simmer; toss with pasta and finish with basil and parmesan."
+  ],
+  [
+    "Lentils tomato basil pasta",
+    "Lunch Dinner",
+    25,
+    3.19,
+    [
+      [
+        "lentils",
+        130
+      ],
+      [
+        "pasta",
+        180
+      ],
+      [
+        "tomato sauce",
+        120
+      ],
+      [
+        "basil",
+        5
+      ],
+      [
+        "parmesan",
+        15
+      ],
+      [
+        "garlic",
+        5
+      ]
+    ],
+    "Cook pasta. Cook protein safely in a skillet with garlic, stir in sauce and simmer; toss with pasta and finish with basil and parmesan."
+  ],
+  [
+    "Chicken breast pesto grain bowl",
+    "Lunch Dinner",
+    20,
+    4.2,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "zucchini",
+        100
+      ],
+      [
+        "pesto",
+        25
+      ],
+      [
+        "tomato",
+        60
+      ]
+    ],
+    "Cook protein safely, saut\u00e9 zucchini, and toss with cooked quinoa, pesto and chopped tomato."
+  ],
+  [
+    "Shrimp pesto grain bowl",
+    "Lunch Dinner",
+    20,
+    6.02,
+    [
+      [
+        "shrimp",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "zucchini",
+        100
+      ],
+      [
+        "pesto",
+        25
+      ],
+      [
+        "tomato",
+        60
+      ]
+    ],
+    "Cook protein safely, saut\u00e9 zucchini, and toss with cooked quinoa, pesto and chopped tomato."
+  ],
+  [
+    "Salmon pesto grain bowl",
+    "Lunch Dinner",
+    20,
+    6.02,
+    [
+      [
+        "salmon",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "zucchini",
+        100
+      ],
+      [
+        "pesto",
+        25
+      ],
+      [
+        "tomato",
+        60
+      ]
+    ],
+    "Cook protein safely, saut\u00e9 zucchini, and toss with cooked quinoa, pesto and chopped tomato."
+  ],
+  [
+    "Tofu pesto grain bowl",
+    "Lunch Dinner",
+    20,
+    3.23,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "zucchini",
+        100
+      ],
+      [
+        "pesto",
+        25
+      ],
+      [
+        "tomato",
+        60
+      ]
+    ],
+    "Cook protein safely, saut\u00e9 zucchini, and toss with cooked quinoa, pesto and chopped tomato."
+  ],
+  [
+    "White beans pesto grain bowl",
+    "Lunch Dinner",
+    20,
+    3.23,
+    [
+      [
+        "white beans",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "zucchini",
+        100
+      ],
+      [
+        "pesto",
+        25
+      ],
+      [
+        "tomato",
+        60
+      ]
+    ],
+    "Cook protein safely, saut\u00e9 zucchini, and toss with cooked quinoa, pesto and chopped tomato."
+  ],
+  [
+    "Chickpeas pesto grain bowl",
+    "Lunch Dinner",
+    20,
+    3.23,
+    [
+      [
+        "chickpeas",
+        130
+      ],
+      [
+        "quinoa",
+        150
+      ],
+      [
+        "zucchini",
+        100
+      ],
+      [
+        "pesto",
+        25
+      ],
+      [
+        "tomato",
+        60
+      ]
+    ],
+    "Cook protein safely, saut\u00e9 zucchini, and toss with cooked quinoa, pesto and chopped tomato."
+  ],
+  [
+    "Ground beef smoky bean chili",
+    "Lunch Dinner",
+    35,
+    4.17,
+    [
+      [
+        "ground beef",
+        130
+      ],
+      [
+        "kidney beans",
+        120
+      ],
+      [
+        "tomato sauce",
+        150
+      ],
+      [
+        "onion",
+        50
+      ],
+      [
+        "cumin",
+        3
+      ],
+      [
+        "paprika",
+        3
+      ]
+    ],
+    "Cook protein and onion, add beans, tomato sauce and spices, and simmer until hot and thick."
+  ],
+  [
+    "Ground turkey smoky bean chili",
+    "Lunch Dinner",
+    35,
+    4.17,
+    [
+      [
+        "ground turkey",
+        130
+      ],
+      [
+        "kidney beans",
+        120
+      ],
+      [
+        "tomato sauce",
+        150
+      ],
+      [
+        "onion",
+        50
+      ],
+      [
+        "cumin",
+        3
+      ],
+      [
+        "paprika",
+        3
+      ]
+    ],
+    "Cook protein and onion, add beans, tomato sauce and spices, and simmer until hot and thick."
+  ],
+  [
+    "Chicken breast smoky bean chili",
+    "Lunch Dinner",
+    35,
+    4.17,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "kidney beans",
+        120
+      ],
+      [
+        "tomato sauce",
+        150
+      ],
+      [
+        "onion",
+        50
+      ],
+      [
+        "cumin",
+        3
+      ],
+      [
+        "paprika",
+        3
+      ]
+    ],
+    "Cook protein and onion, add beans, tomato sauce and spices, and simmer until hot and thick."
+  ],
+  [
+    "Tofu smoky bean chili",
+    "Lunch Dinner",
+    35,
+    3.2,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "kidney beans",
+        120
+      ],
+      [
+        "tomato sauce",
+        150
+      ],
+      [
+        "onion",
+        50
+      ],
+      [
+        "cumin",
+        3
+      ],
+      [
+        "paprika",
+        3
+      ]
+    ],
+    "Cook protein and onion, add beans, tomato sauce and spices, and simmer until hot and thick."
+  ],
+  [
+    "Lentils smoky bean chili",
+    "Lunch Dinner",
+    35,
+    3.2,
+    [
+      [
+        "lentils",
+        130
+      ],
+      [
+        "kidney beans",
+        120
+      ],
+      [
+        "tomato sauce",
+        150
+      ],
+      [
+        "onion",
+        50
+      ],
+      [
+        "cumin",
+        3
+      ],
+      [
+        "paprika",
+        3
+      ]
+    ],
+    "Cook protein and onion, add beans, tomato sauce and spices, and simmer until hot and thick."
+  ],
+  [
+    "Chicken breast crunchy slaw wrap",
+    "Lunch",
+    15,
+    3.9,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "tortilla",
+        70
+      ],
+      [
+        "cabbage",
+        80
+      ],
+      [
+        "carrot",
+        50
+      ],
+      [
+        "plain yogurt",
+        40
+      ],
+      [
+        "mustard",
+        8
+      ]
+    ],
+    "Mix shredded cabbage and carrot with yogurt and mustard. Add ready-to-eat protein and roll in tortilla."
+  ],
+  [
+    "Tuna crunchy slaw wrap",
+    "Lunch",
+    15,
+    2.92,
+    [
+      [
+        "tuna",
+        130
+      ],
+      [
+        "tortilla",
+        70
+      ],
+      [
+        "cabbage",
+        80
+      ],
+      [
+        "carrot",
+        50
+      ],
+      [
+        "plain yogurt",
+        40
+      ],
+      [
+        "mustard",
+        8
+      ]
+    ],
+    "Mix shredded cabbage and carrot with yogurt and mustard. Add ready-to-eat protein and roll in tortilla."
+  ],
+  [
+    "Shrimp crunchy slaw wrap",
+    "Lunch",
+    15,
+    5.72,
+    [
+      [
+        "shrimp",
+        130
+      ],
+      [
+        "tortilla",
+        70
+      ],
+      [
+        "cabbage",
+        80
+      ],
+      [
+        "carrot",
+        50
+      ],
+      [
+        "plain yogurt",
+        40
+      ],
+      [
+        "mustard",
+        8
+      ]
+    ],
+    "Mix shredded cabbage and carrot with yogurt and mustard. Add ready-to-eat protein and roll in tortilla."
+  ],
+  [
+    "Tofu crunchy slaw wrap",
+    "Lunch",
+    15,
+    2.92,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "tortilla",
+        70
+      ],
+      [
+        "cabbage",
+        80
+      ],
+      [
+        "carrot",
+        50
+      ],
+      [
+        "plain yogurt",
+        40
+      ],
+      [
+        "mustard",
+        8
+      ]
+    ],
+    "Mix shredded cabbage and carrot with yogurt and mustard. Add ready-to-eat protein and roll in tortilla."
+  ],
+  [
+    "Chickpeas crunchy slaw wrap",
+    "Lunch",
+    15,
+    2.92,
+    [
+      [
+        "chickpeas",
+        130
+      ],
+      [
+        "tortilla",
+        70
+      ],
+      [
+        "cabbage",
+        80
+      ],
+      [
+        "carrot",
+        50
+      ],
+      [
+        "plain yogurt",
+        40
+      ],
+      [
+        "mustard",
+        8
+      ]
+    ],
+    "Mix shredded cabbage and carrot with yogurt and mustard. Add ready-to-eat protein and roll in tortilla."
+  ],
+  [
+    "Steak balsamic vegetable salad",
+    "Lunch Dinner",
+    20,
+    5.56,
+    [
+      [
+        "steak",
+        130
+      ],
+      [
+        "arugula",
+        50
+      ],
+      [
+        "beets",
+        100
+      ],
+      [
+        "feta",
+        30
+      ],
+      [
+        "balsamic vinegar",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ]
+    ],
+    "Cook protein safely if needed. Toss arugula and cooked beets with feta, vinegar and oil; top with protein."
+  ],
+  [
+    "Chicken breast balsamic vegetable salad",
+    "Lunch Dinner",
+    20,
+    3.74,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "arugula",
+        50
+      ],
+      [
+        "beets",
+        100
+      ],
+      [
+        "feta",
+        30
+      ],
+      [
+        "balsamic vinegar",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ]
+    ],
+    "Cook protein safely if needed. Toss arugula and cooked beets with feta, vinegar and oil; top with protein."
+  ],
+  [
+    "Salmon balsamic vegetable salad",
+    "Lunch Dinner",
+    20,
+    5.56,
+    [
+      [
+        "salmon",
+        130
+      ],
+      [
+        "arugula",
+        50
+      ],
+      [
+        "beets",
+        100
+      ],
+      [
+        "feta",
+        30
+      ],
+      [
+        "balsamic vinegar",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ]
+    ],
+    "Cook protein safely if needed. Toss arugula and cooked beets with feta, vinegar and oil; top with protein."
+  ],
+  [
+    "Tofu balsamic vegetable salad",
+    "Lunch Dinner",
+    20,
+    2.77,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "arugula",
+        50
+      ],
+      [
+        "beets",
+        100
+      ],
+      [
+        "feta",
+        30
+      ],
+      [
+        "balsamic vinegar",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ]
+    ],
+    "Cook protein safely if needed. Toss arugula and cooked beets with feta, vinegar and oil; top with protein."
+  ],
+  [
+    "Lentils balsamic vegetable salad",
+    "Lunch Dinner",
+    20,
+    2.77,
+    [
+      [
+        "lentils",
+        130
+      ],
+      [
+        "arugula",
+        50
+      ],
+      [
+        "beets",
+        100
+      ],
+      [
+        "feta",
+        30
+      ],
+      [
+        "balsamic vinegar",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ]
+    ],
+    "Cook protein safely if needed. Toss arugula and cooked beets with feta, vinegar and oil; top with protein."
+  ],
+  [
+    "White beans balsamic vegetable salad",
+    "Lunch Dinner",
+    20,
+    2.77,
+    [
+      [
+        "white beans",
+        130
+      ],
+      [
+        "arugula",
+        50
+      ],
+      [
+        "beets",
+        100
+      ],
+      [
+        "feta",
+        30
+      ],
+      [
+        "balsamic vinegar",
+        15
+      ],
+      [
+        "olive oil",
+        8
+      ]
+    ],
+    "Cook protein safely if needed. Toss arugula and cooked beets with feta, vinegar and oil; top with protein."
+  ],
+  [
+    "Steak mushroom skillet",
+    "Dinner",
+    25,
+    6.12,
+    [
+      [
+        "steak",
+        130
+      ],
+      [
+        "mushrooms",
+        120
+      ],
+      [
+        "onion",
+        50
+      ],
+      [
+        "potato",
+        180
+      ],
+      [
+        "butter",
+        8
+      ],
+      [
+        "garlic",
+        5
+      ]
+    ],
+    "Saut\u00e9 mushrooms and onion in butter, add cooked diced potatoes and garlic. Cook protein safely and serve with skillet vegetables."
+  ],
+  [
+    "Pork loin mushroom skillet",
+    "Dinner",
+    25,
+    4.3,
+    [
+      [
+        "pork loin",
+        130
+      ],
+      [
+        "mushrooms",
+        120
+      ],
+      [
+        "onion",
+        50
+      ],
+      [
+        "potato",
+        180
+      ],
+      [
+        "butter",
+        8
+      ],
+      [
+        "garlic",
+        5
+      ]
+    ],
+    "Saut\u00e9 mushrooms and onion in butter, add cooked diced potatoes and garlic. Cook protein safely and serve with skillet vegetables."
+  ],
+  [
+    "Chicken breast mushroom skillet",
+    "Dinner",
+    25,
+    4.3,
+    [
+      [
+        "chicken breast",
+        130
+      ],
+      [
+        "mushrooms",
+        120
+      ],
+      [
+        "onion",
+        50
+      ],
+      [
+        "potato",
+        180
+      ],
+      [
+        "butter",
+        8
+      ],
+      [
+        "garlic",
+        5
+      ]
+    ],
+    "Saut\u00e9 mushrooms and onion in butter, add cooked diced potatoes and garlic. Cook protein safely and serve with skillet vegetables."
+  ],
+  [
+    "Chicken thigh mushroom skillet",
+    "Dinner",
+    25,
+    4.3,
+    [
+      [
+        "chicken thigh",
+        130
+      ],
+      [
+        "mushrooms",
+        120
+      ],
+      [
+        "onion",
+        50
+      ],
+      [
+        "potato",
+        180
+      ],
+      [
+        "butter",
+        8
+      ],
+      [
+        "garlic",
+        5
+      ]
+    ],
+    "Saut\u00e9 mushrooms and onion in butter, add cooked diced potatoes and garlic. Cook protein safely and serve with skillet vegetables."
+  ],
+  [
+    "Tofu mushroom skillet",
+    "Dinner",
+    25,
+    3.33,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "mushrooms",
+        120
+      ],
+      [
+        "onion",
+        50
+      ],
+      [
+        "potato",
+        180
+      ],
+      [
+        "butter",
+        8
+      ],
+      [
+        "garlic",
+        5
+      ]
+    ],
+    "Saut\u00e9 mushrooms and onion in butter, add cooked diced potatoes and garlic. Cook protein safely and serve with skillet vegetables."
+  ],
+  [
+    "Egg hummus toast",
+    "Breakfast Lunch",
+    10,
+    2.74,
+    [
+      [
+        "egg",
+        130
+      ],
+      [
+        "whole wheat bread",
+        80
+      ],
+      [
+        "hummus",
+        45
+      ],
+      [
+        "cucumber",
+        70
+      ],
+      [
+        "paprika",
+        2
+      ]
+    ],
+    "Toast bread, spread hummus and top with ready-to-eat protein and sliced cucumber; sprinkle paprika."
+  ],
+  [
+    "Chickpeas hummus toast",
+    "Breakfast Lunch",
+    10,
+    2.74,
+    [
+      [
+        "chickpeas",
+        130
+      ],
+      [
+        "whole wheat bread",
+        80
+      ],
+      [
+        "hummus",
+        45
+      ],
+      [
+        "cucumber",
+        70
+      ],
+      [
+        "paprika",
+        2
+      ]
+    ],
+    "Toast bread, spread hummus and top with ready-to-eat protein and sliced cucumber; sprinkle paprika."
+  ],
+  [
+    "Tuna hummus toast",
+    "Breakfast Lunch",
+    10,
+    2.74,
+    [
+      [
+        "tuna",
+        130
+      ],
+      [
+        "whole wheat bread",
+        80
+      ],
+      [
+        "hummus",
+        45
+      ],
+      [
+        "cucumber",
+        70
+      ],
+      [
+        "paprika",
+        2
+      ]
+    ],
+    "Toast bread, spread hummus and top with ready-to-eat protein and sliced cucumber; sprinkle paprika."
+  ],
+  [
+    "Tofu hummus toast",
+    "Breakfast Lunch",
+    10,
+    2.74,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "whole wheat bread",
+        80
+      ],
+      [
+        "hummus",
+        45
+      ],
+      [
+        "cucumber",
+        70
+      ],
+      [
+        "paprika",
+        2
+      ]
+    ],
+    "Toast bread, spread hummus and top with ready-to-eat protein and sliced cucumber; sprinkle paprika."
+  ],
+  [
+    "Apple fruit yogurt oats",
+    "Breakfast",
+    8,
+    2.74,
+    [
+      [
+        "apple",
+        100
+      ],
+      [
+        "oats",
+        45
+      ],
+      [
+        "greek yogurt",
+        170
+      ],
+      [
+        "chia seeds",
+        10
+      ],
+      [
+        "cinnamon",
+        2
+      ]
+    ],
+    "Cook oats in water or soak overnight in yogurt with water as needed. Top with yogurt, chopped fruit, chia and cinnamon."
+  ],
+  [
+    "Pear fruit yogurt oats",
+    "Breakfast",
+    8,
+    2.74,
+    [
+      [
+        "pear",
+        100
+      ],
+      [
+        "oats",
+        45
+      ],
+      [
+        "greek yogurt",
+        170
+      ],
+      [
+        "chia seeds",
+        10
+      ],
+      [
+        "cinnamon",
+        2
+      ]
+    ],
+    "Cook oats in water or soak overnight in yogurt with water as needed. Top with yogurt, chopped fruit, chia and cinnamon."
+  ],
+  [
+    "Strawberries fruit yogurt oats",
+    "Breakfast",
+    8,
+    2.74,
+    [
+      [
+        "strawberries",
+        100
+      ],
+      [
+        "oats",
+        45
+      ],
+      [
+        "greek yogurt",
+        170
+      ],
+      [
+        "chia seeds",
+        10
+      ],
+      [
+        "cinnamon",
+        2
+      ]
+    ],
+    "Cook oats in water or soak overnight in yogurt with water as needed. Top with yogurt, chopped fruit, chia and cinnamon."
+  ],
+  [
+    "Blueberries fruit yogurt oats",
+    "Breakfast",
+    8,
+    2.74,
+    [
+      [
+        "blueberries",
+        100
+      ],
+      [
+        "oats",
+        45
+      ],
+      [
+        "greek yogurt",
+        170
+      ],
+      [
+        "chia seeds",
+        10
+      ],
+      [
+        "cinnamon",
+        2
+      ]
+    ],
+    "Cook oats in water or soak overnight in yogurt with water as needed. Top with yogurt, chopped fruit, chia and cinnamon."
+  ],
+  [
+    "Banana fruit yogurt oats",
+    "Breakfast",
+    8,
+    2.74,
+    [
+      [
+        "banana",
+        100
+      ],
+      [
+        "oats",
+        45
+      ],
+      [
+        "greek yogurt",
+        170
+      ],
+      [
+        "chia seeds",
+        10
+      ],
+      [
+        "cinnamon",
+        2
+      ]
+    ],
+    "Cook oats in water or soak overnight in yogurt with water as needed. Top with yogurt, chopped fruit, chia and cinnamon."
+  ],
+  [
+    "Apple fruit cottage cheese toast",
+    "Breakfast",
+    8,
+    2.79,
+    [
+      [
+        "apple",
+        100
+      ],
+      [
+        "sourdough bread",
+        80
+      ],
+      [
+        "cottage cheese",
+        150
+      ],
+      [
+        "honey",
+        10
+      ]
+    ],
+    "Toast bread, spread cottage cheese and top with sliced fruit and honey."
+  ],
+  [
+    "Pear fruit cottage cheese toast",
+    "Breakfast",
+    8,
+    2.79,
+    [
+      [
+        "pear",
+        100
+      ],
+      [
+        "sourdough bread",
+        80
+      ],
+      [
+        "cottage cheese",
+        150
+      ],
+      [
+        "honey",
+        10
+      ]
+    ],
+    "Toast bread, spread cottage cheese and top with sliced fruit and honey."
+  ],
+  [
+    "Strawberries fruit cottage cheese toast",
+    "Breakfast",
+    8,
+    2.79,
+    [
+      [
+        "strawberries",
+        100
+      ],
+      [
+        "sourdough bread",
+        80
+      ],
+      [
+        "cottage cheese",
+        150
+      ],
+      [
+        "honey",
+        10
+      ]
+    ],
+    "Toast bread, spread cottage cheese and top with sliced fruit and honey."
+  ],
+  [
+    "Blueberries fruit cottage cheese toast",
+    "Breakfast",
+    8,
+    2.79,
+    [
+      [
+        "blueberries",
+        100
+      ],
+      [
+        "sourdough bread",
+        80
+      ],
+      [
+        "cottage cheese",
+        150
+      ],
+      [
+        "honey",
+        10
+      ]
+    ],
+    "Toast bread, spread cottage cheese and top with sliced fruit and honey."
+  ],
+  [
+    "Banana fruit cottage cheese toast",
+    "Breakfast",
+    8,
+    2.79,
+    [
+      [
+        "banana",
+        100
+      ],
+      [
+        "sourdough bread",
+        80
+      ],
+      [
+        "cottage cheese",
+        150
+      ],
+      [
+        "honey",
+        10
+      ]
+    ],
+    "Toast bread, spread cottage cheese and top with sliced fruit and honey."
+  ],
+  [
+    "Mushrooms breakfast scramble",
+    "Breakfast",
+    15,
+    2.83,
+    [
+      [
+        "mushrooms",
+        100
+      ],
+      [
+        "egg",
+        150
+      ],
+      [
+        "whole wheat bread",
+        70
+      ],
+      [
+        "olive oil",
+        5
+      ],
+      [
+        "feta",
+        25
+      ]
+    ],
+    "Saut\u00e9 chopped vegetable in oil, add beaten eggs and cook until set. Top with feta and serve with toast."
+  ],
+  [
+    "Bell pepper breakfast scramble",
+    "Breakfast",
+    15,
+    2.83,
+    [
+      [
+        "bell pepper",
+        100
+      ],
+      [
+        "egg",
+        150
+      ],
+      [
+        "whole wheat bread",
+        70
+      ],
+      [
+        "olive oil",
+        5
+      ],
+      [
+        "feta",
+        25
+      ]
+    ],
+    "Saut\u00e9 chopped vegetable in oil, add beaten eggs and cook until set. Top with feta and serve with toast."
+  ],
+  [
+    "Zucchini breakfast scramble",
+    "Breakfast",
+    15,
+    2.83,
+    [
+      [
+        "zucchini",
+        100
+      ],
+      [
+        "egg",
+        150
+      ],
+      [
+        "whole wheat bread",
+        70
+      ],
+      [
+        "olive oil",
+        5
+      ],
+      [
+        "feta",
+        25
+      ]
+    ],
+    "Saut\u00e9 chopped vegetable in oil, add beaten eggs and cook until set. Top with feta and serve with toast."
+  ],
+  [
+    "Spinach breakfast scramble",
+    "Breakfast",
+    15,
+    2.83,
+    [
+      [
+        "spinach",
+        100
+      ],
+      [
+        "egg",
+        150
+      ],
+      [
+        "whole wheat bread",
+        70
+      ],
+      [
+        "olive oil",
+        5
+      ],
+      [
+        "feta",
+        25
+      ]
+    ],
+    "Saut\u00e9 chopped vegetable in oil, add beaten eggs and cook until set. Top with feta and serve with toast."
+  ],
+  [
+    "Asparagus breakfast scramble",
+    "Breakfast",
+    15,
+    2.83,
+    [
+      [
+        "asparagus",
+        100
+      ],
+      [
+        "egg",
+        150
+      ],
+      [
+        "whole wheat bread",
+        70
+      ],
+      [
+        "olive oil",
+        5
+      ],
+      [
+        "feta",
+        25
+      ]
+    ],
+    "Saut\u00e9 chopped vegetable in oil, add beaten eggs and cook until set. Top with feta and serve with toast."
+  ],
+  [
+    "Strawberries fruit and seed smoothie",
+    "Breakfast",
+    5,
+    3.21,
+    [
+      [
+        "strawberries",
+        100
+      ],
+      [
+        "milk",
+        200
+      ],
+      [
+        "greek yogurt",
+        120
+      ],
+      [
+        "sunflower seeds",
+        15
+      ],
+      [
+        "oats",
+        25
+      ]
+    ],
+    "Blend fruit, milk, yogurt, seeds and oats until smooth; add water to adjust thickness."
+  ],
+  [
+    "Blueberries fruit and seed smoothie",
+    "Breakfast",
+    5,
+    3.21,
+    [
+      [
+        "blueberries",
+        100
+      ],
+      [
+        "milk",
+        200
+      ],
+      [
+        "greek yogurt",
+        120
+      ],
+      [
+        "sunflower seeds",
+        15
+      ],
+      [
+        "oats",
+        25
+      ]
+    ],
+    "Blend fruit, milk, yogurt, seeds and oats until smooth; add water to adjust thickness."
+  ],
+  [
+    "Banana fruit and seed smoothie",
+    "Breakfast",
+    5,
+    3.21,
+    [
+      [
+        "banana",
+        100
+      ],
+      [
+        "milk",
+        200
+      ],
+      [
+        "greek yogurt",
+        120
+      ],
+      [
+        "sunflower seeds",
+        15
+      ],
+      [
+        "oats",
+        25
+      ]
+    ],
+    "Blend fruit, milk, yogurt, seeds and oats until smooth; add water to adjust thickness."
+  ],
+  [
+    "Pear fruit and seed smoothie",
+    "Breakfast",
+    5,
+    3.21,
+    [
+      [
+        "pear",
+        100
+      ],
+      [
+        "milk",
+        200
+      ],
+      [
+        "greek yogurt",
+        120
+      ],
+      [
+        "sunflower seeds",
+        15
+      ],
+      [
+        "oats",
+        25
+      ]
+    ],
+    "Blend fruit, milk, yogurt, seeds and oats until smooth; add water to adjust thickness."
+  ],
+  [
+    "Apple warm spiced breakfast bowl",
+    "Breakfast",
+    10,
+    2.88,
+    [
+      [
+        "apple",
+        100
+      ],
+      [
+        "oats",
+        60
+      ],
+      [
+        "milk",
+        180
+      ],
+      [
+        "walnuts",
+        15
+      ],
+      [
+        "maple syrup",
+        10
+      ],
+      [
+        "cinnamon",
+        2
+      ]
+    ],
+    "Simmer oats in milk with chopped fruit or cooked pumpkin and cinnamon; top with walnuts and maple syrup."
+  ],
+  [
+    "Pear warm spiced breakfast bowl",
+    "Breakfast",
+    10,
+    2.88,
+    [
+      [
+        "pear",
+        100
+      ],
+      [
+        "oats",
+        60
+      ],
+      [
+        "milk",
+        180
+      ],
+      [
+        "walnuts",
+        15
+      ],
+      [
+        "maple syrup",
+        10
+      ],
+      [
+        "cinnamon",
+        2
+      ]
+    ],
+    "Simmer oats in milk with chopped fruit or cooked pumpkin and cinnamon; top with walnuts and maple syrup."
+  ],
+  [
+    "Banana warm spiced breakfast bowl",
+    "Breakfast",
+    10,
+    2.88,
+    [
+      [
+        "banana",
+        100
+      ],
+      [
+        "oats",
+        60
+      ],
+      [
+        "milk",
+        180
+      ],
+      [
+        "walnuts",
+        15
+      ],
+      [
+        "maple syrup",
+        10
+      ],
+      [
+        "cinnamon",
+        2
+      ]
+    ],
+    "Simmer oats in milk with chopped fruit or cooked pumpkin and cinnamon; top with walnuts and maple syrup."
+  ],
+  [
+    "Pumpkin warm spiced breakfast bowl",
+    "Breakfast",
+    10,
+    2.88,
+    [
+      [
+        "pumpkin",
+        100
+      ],
+      [
+        "oats",
+        60
+      ],
+      [
+        "milk",
+        180
+      ],
+      [
+        "walnuts",
+        15
+      ],
+      [
+        "maple syrup",
+        10
+      ],
+      [
+        "cinnamon",
+        2
+      ]
+    ],
+    "Simmer oats in milk with chopped fruit or cooked pumpkin and cinnamon; top with walnuts and maple syrup."
+  ],
+  [
+    "Salmon avocado rice bowl",
+    "Lunch Dinner",
+    15,
+    5.9,
+    [
+      [
+        "salmon",
+        130
+      ],
+      [
+        "brown rice",
+        150
+      ],
+      [
+        "avocado",
+        60
+      ],
+      [
+        "cucumber",
+        70
+      ],
+      [
+        "lime juice",
+        15
+      ],
+      [
+        "hot sauce",
+        5
+      ]
+    ],
+    "Warm cooked rice and top with ready-to-eat protein, avocado and cucumber. Finish with lime and hot sauce."
+  ],
+  [
+    "Tuna avocado rice bowl",
+    "Lunch Dinner",
+    15,
+    3.1,
+    [
+      [
+        "tuna",
+        130
+      ],
+      [
+        "brown rice",
+        150
+      ],
+      [
+        "avocado",
+        60
+      ],
+      [
+        "cucumber",
+        70
+      ],
+      [
+        "lime juice",
+        15
+      ],
+      [
+        "hot sauce",
+        5
+      ]
+    ],
+    "Warm cooked rice and top with ready-to-eat protein, avocado and cucumber. Finish with lime and hot sauce."
+  ],
+  [
+    "Shrimp avocado rice bowl",
+    "Lunch Dinner",
+    15,
+    5.9,
+    [
+      [
+        "shrimp",
+        130
+      ],
+      [
+        "brown rice",
+        150
+      ],
+      [
+        "avocado",
+        60
+      ],
+      [
+        "cucumber",
+        70
+      ],
+      [
+        "lime juice",
+        15
+      ],
+      [
+        "hot sauce",
+        5
+      ]
+    ],
+    "Warm cooked rice and top with ready-to-eat protein, avocado and cucumber. Finish with lime and hot sauce."
+  ],
+  [
+    "Tofu avocado rice bowl",
+    "Lunch Dinner",
+    15,
+    3.1,
+    [
+      [
+        "tofu",
+        130
+      ],
+      [
+        "brown rice",
+        150
+      ],
+      [
+        "avocado",
+        60
+      ],
+      [
+        "cucumber",
+        70
+      ],
+      [
+        "lime juice",
+        15
+      ],
+      [
+        "hot sauce",
+        5
+      ]
+    ],
+    "Warm cooked rice and top with ready-to-eat protein, avocado and cucumber. Finish with lime and hot sauce."
+  ],
+  [
+    "Edamame avocado rice bowl",
+    "Lunch Dinner",
+    15,
+    3.1,
+    [
+      [
+        "edamame",
+        130
+      ],
+      [
+        "brown rice",
+        150
+      ],
+      [
+        "avocado",
+        60
+      ],
+      [
+        "cucumber",
+        70
+      ],
+      [
+        "lime juice",
+        15
+      ],
+      [
+        "hot sauce",
+        5
+      ]
+    ],
+    "Warm cooked rice and top with ready-to-eat protein, avocado and cucumber. Finish with lime and hot sauce."
+  ],
+  [
+    "Black beans avocado rice bowl",
+    "Lunch Dinner",
+    15,
+    3.1,
+    [
+      [
+        "black beans",
+        130
+      ],
+      [
+        "brown rice",
+        150
+      ],
+      [
+        "avocado",
+        60
+      ],
+      [
+        "cucumber",
+        70
+      ],
+      [
+        "lime juice",
+        15
+      ],
+      [
+        "hot sauce",
+        5
+      ]
+    ],
+    "Warm cooked rice and top with ready-to-eat protein, avocado and cucumber. Finish with lime and hot sauce."
   ]
 ];
